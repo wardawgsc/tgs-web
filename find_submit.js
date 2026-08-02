@@ -1,0 +1,9 @@
+const fs = require('fs');
+const c = fs.readFileSync('C:/Projects/tgs-web/index.html', 'utf8');
+const idx = c.indexOf("'quoteForm').addEventListener('submit'");
+console.log('Submit at', idx);
+if (idx > 0) {
+    console.log(c.substring(idx, idx + 2000));
+} else {
+    console.log('Not found');
+}
